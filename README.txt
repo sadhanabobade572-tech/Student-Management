@@ -1,1 +1,4 @@
-Welcome to Student Management
+
+Welcome to Student Management and registration
+
+
